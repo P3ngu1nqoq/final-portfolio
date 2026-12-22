@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>李杰翰87｜個人作品集</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts (Noto Sans TC) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- 自訂 CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav">
+
+  <!-- 1. 導覽列 Navbar -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">李杰翰87</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="切換選單">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">作品集</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">技能</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reflection">學習心得</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. 首頁 Hero 區塊 -->
+  <header id="home" class="hero-section text-white py-5">
+    <div class="container py-4">
+      <div class="row align-items-center g-4">
+        <div class="col-md-7 text-center text-md-start">
+          <p class="text-uppercase tracking-wide mb-2 text-accent">Hello, I'm</p>
+          <h1 class="display-4 fw-bold mb-3">李杰翰</h1>
+          <p class="lead mb-4">國立台北教育大學學生｜資訊程式 × 網頁設計 × 生成式 AI 應用</p>
+          <a href="#portfolio" class="btn btn-accent btn-lg px-4">探索我的作品</a>
+        </div>
+        <div class="col-md-5 text-center">
+          <img src="images/avatar.png" alt="李杰翰的個人頭像" class="hero-avatar img-fluid shadow">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. 關於我 & 個人學經歷 -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">關於我 About Me</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 info-card p-4 border-0 shadow-sm">
+            <h3 class="h5 fw-bold mb-3">個人簡介</h3>
+            <p class="mb-2">目前就讀於國立台北教育大學，平時專注於程式設計、系統基礎與網頁開發，同時探索生成式 AI 在圖像、音樂與數位內容創作上的應用。</p>
+            <p class="mb-0 text-muted">興趣與專長：Java / C++ 程式設計、網頁前端排版、AI 工具應用與數位創作；未來希望持續精進軟體開發與跨領域應用能力，為研究所進修與實務專案累積作品。</p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 info-card p-4 border-0 shadow-sm">
+            <h3 class="h5 fw-bold mb-3">學經歷與專業技能</h3>
+            <ul class="list-unstyled mb-0 experience-list">
+              <li><strong>教育背景：</strong>國立台北教育大學 大學部在學</li>
+              <li><strong>學習經歷：</strong>修習 Java 物件導向程式設計、資料結構、電腦網路、機率與線性代數、電子學及網頁設計相關課程</li>
+              <li><strong>工具與能力：</strong>HTML5 / CSS3 / Bootstrap 5、Java、C++、Rhino 3D、Gemini、Google Lyria、Suno AI</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 個人作品集 Portfolio（5件指定作品） -->
+  <section id="portfolio" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">個人作品集 Portfolio</h2>
+      <div class="row g-4">
+
+        <!-- 作品 1: 09/22 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 portfolio-card border-0 shadow-sm">
+            <img src="images/island.png" class="card-img-top portfolio-img" alt="我的礁島想像">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tag align-self-start mb-2">09/22｜AI 圖像創作</span>
+              <h3 class="card-title h5 fw-bold">《我的礁島想像》</h3>
+              <p class="card-text text-muted small flex-grow-1">運用 Gemini Nano Banana 打造心中理想的創意礁島視覺圖像，展現空間氛圍與配色構想。</p>
+              <p class="small mb-3"><strong>工具：</strong>Gemini Nano Banana</p>
+              <button class="btn btn-outline-navy mt-auto" data-bs-toggle="modal" data-bs-target="#modalWork1">查看創作理念</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 作品 2: 09/29 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 portfolio-card border-0 shadow-sm">
+            <img src="images/product.png" class="card-img-top portfolio-img" alt="從 AI 商品到廣告文案">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tag align-self-start mb-2">09/29｜商品與文案</span>
+              <h3 class="card-title h5 fw-bold">從 AI 商品到廣告文案</h3>
+              <p class="card-text text-muted small flex-grow-1">發想商品概念並生成商業視覺圖，搭配對應目標族群的吸睛廣告文案。</p>
+              <p class="small mb-3"><strong>工具：</strong>生成式 AI 圖像與文案工具</p>
+              <button class="btn btn-outline-navy mt-auto" data-bs-toggle="modal" data-bs-target="#modalWork2">查看廣告文案</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 作品 3: 10/06 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 portfolio-card border-0 shadow-sm">
+            <div class="audio-cover d-flex align-items-center justify-content-center p-3">
+              <audio controls class="w-100">
+                <source src="audio/lyria.mp3" type="audio/mpeg">
+                您的瀏覽器不支援音訊播放。
+              </audio>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tag align-self-start mb-2">10/06｜AI 音樂生成</span>
+              <h3 class="card-title h5 fw-bold">Google Lyria 3.5 生成式音樂</h3>
+              <p class="card-text text-muted small flex-grow-1">透過文字提示詞引導曲風、節奏與情緒，創作原創純音樂作品。</p>
+              <p class="small mb-3"><strong>工具：</strong>Google Lyria 3.5</p>
+              <button class="btn btn-outline-navy mt-auto" data-bs-toggle="modal" data-bs-target="#modalWork3">查看創作說明</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 作品 4: 10/13 -->
+        <div class="col-12 col-md-6 col-lg-6">
+          <div class="card h-100 portfolio-card border-0 shadow-sm">
+            <div class="audio-cover audio-cover-alt d-flex flex-column align-items-center justify-content-center p-3 text-white text-center">
+            <p class="mb-3 small opacity-75">點擊前往 Suno 平台試聽完整歌曲</p>
+            <a href="https://suno.com/s/501ZYf3XZQLmye8B" class="btn btn-light btn-sm px-4" target="_blank" rel="noopener">
+                ▶ 前往試聽
+            </a>
+            </div>
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tag align-self-start mb-2">10/13｜AI 音樂創作</span>
+              <h3 class="card-title h5 fw-bold">Suno AI，獨一無二的音樂創作</h3>
+              <p class="card-text text-muted small flex-grow-1">結合歌詞結構與風格設定，利用 Suno AI 製作具備人聲與編曲的完整歌曲。</p>
+              <p class="small mb-3"><strong>工具：</strong>Suno AI</p>
+              <button class="btn btn-outline-navy mt-auto" data-bs-toggle="modal" data-bs-target="#modalWork4">查看歌詞與說明</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 作品 5: 期中專案 -->
+        <div class="col-12 col-md-12 col-lg-6">
+          <div class="card h-100 portfolio-card border-0 shadow-sm">
+            <img src="images/midterm.png" class="card-img-top portfolio-img" alt="期中完整作品">
+            <div class="card-body d-flex flex-column">
+              <span class="badge bg-tag align-self-start mb-2">期中專案｜完整成果</span>
+              <h3 class="card-title h5 fw-bold">期中完整作品</h3>
+              <p class="card-text text-muted small flex-grow-1">整合前期提案、製作過程與最終成果的完整期中專案展示。</p>
+              <p class="small mb-3"><strong>工具：</strong>HTML / CSS / Bootstrap / 生成式 AI</p>
+              <div class="d-flex gap-2 mt-auto">
+                <button class="btn btn-outline-navy flex-grow-1" data-bs-toggle="modal" data-bs-target="#modalWork5">查看製作過程</button>
+                <a href="https://canva.link/cg8z0dc4uye2lyr" class="btn btn-navy flex-grow-1" target="_blank" rel="noopener">開啟作品連結</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 個人技能 Skills -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">個人技能 Skills</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-6">
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>HTML / CSS / Bootstrap 5</span><span>85%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-navy" style="width: 85%"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>網頁設計與 RWD 排版</span><span>80%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-navy" style="width: 80%"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>文案撰寫與內容企劃</span><span>75%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-navy" style="width: 75%"></div></div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>AI 圖像生成（Gemini Nano Banana）</span><span>85%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-accent" style="width: 85%"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>AI 音樂生成（Lyria / Suno AI）</span><span>80%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-accent" style="width: 80%"></div></div>
+          </div>
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1"><span>程式設計（Java / C++）</span><span>85%</span></div>
+            <div class="progress skill-bar"><div class="progress-bar bg-accent" style="width: 85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 學習心得與反思 Reflection（至少 150 字） -->
+  <section id="reflection" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">學習心得與反思 Reflection</h2>
+      <div class="card border-0 shadow-sm p-4 p-md-5 reflection-card mx-auto">
+        <p class="lh-lg mb-0">
+          這個學期的課程讓我對生成式 AI 的應用有了更深入的理解與實際操作經驗。
+          從最初的圖像生成到音樂創作，每一個專案都需要我仔細思考提示詞的設計、作品的風格定位以及如何將 AI 工具與我的創意結合。
+          透過不斷嘗試與調整，我學會了如何有效地引導 AI 生成符合預期的內容，同時也提升了我的問題解決能力與創意思維。
+          此外，課程中強調的作品集整理與展示技巧，讓我明白了如何將自己的學習成果以專業且吸引人的方式呈現給他人。
+          整體而言，這門課程不僅增強了我的技術能力，也培養了我在數位創作領域的自信心與持續學習的動力。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 頁尾 Footer -->
+  <footer class="bg-navy text-white text-center py-3">
+    <div class="container small">
+      © 2026 李杰翰87 | My Personal Portfolio
+    </div>
+  </footer>
+
+  <!-- 返回頁首按鈕（互動功能 2） -->
+  <button id="backToTop" class="btn btn-accent rounded-circle shadow" aria-label="返回頁首">↑</button>
+
+  <!-- 作品 Modal 彈跳視窗（互動功能 1） -->
+  <div class="modal fade" id="modalWork1" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">《我的礁島想像》創作理念</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            <h6 class="fw-bold mt-3">創作理念</h6>
+            我設計這座礁島，是希望把「自然景觀」與「中秋節的團圓意象」放在同一圖片裡，畢竟
+            這禮拜就是中秋節，所以才會有這個想法。礁島以海岸、清澈海水、奇岩怪石與天然
+            拱門作為主要特色，讓島本身具有探索與神秘感；島上的傳統小木屋、木棧道與自然
+            藝術裝置，則增加生活感與人與自然共存的氛圍。中秋元素選擇滿月、月兔、燈籠與
+            海上漂流燈，讓節日氣氛自然融入環境，而不是單純把節慶物件堆在畫面中。寫實版
+            本希望呈現真實的光影、海水與岩石質感；漫畫版本則把同一個場景轉化成更夢幻、
+            更溫暖的中秋世界。<br>
+            和我原本的想像相比，生成結果在細節與氛圍上比預期更豐富，例如海水的透明層
+            次、岩石的紋理、夕陽與月光的反射，以及夜間燈火形成的視覺焦點都很明顯，另外
+            AI在顏色上的呈現，也多少驚艷到我。漫畫版本也比原先預想的更有幻想感，月兔與
+            滿月成為主要視覺焦點。不過，部分木屋與自然藝術裝置的具體造型仍較概念化，若
+            要繼續修改，我會再明確規定木屋形式、植物種類與藝術裝置的位置，讓島嶼的世界
+            觀更加完整。<br>
+
+            <h6 class="fw-bold mt-3">Prompt 設計思路與配色說明</h6>
+            一座礁島，改為溫暖明亮的漫畫／動畫風格，主題是中秋節。夜晚有巨大
+            明亮的滿月、月兔、橘黃色燈籠、月餅與海上漂流燈；傳統小木屋與木棧道散
+            發暖光，奇岩怪石與天然拱門仍是島嶼特色。海面倒映月光與燈火，天空有
+            星星，整體色彩夢幻、溫馨、充滿節慶感，同時保留海岸、礁岩與自然藝術裝置。<br>
+            </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalWork2" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">從 AI 商品到廣告文案</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body lh-lg">
+            <h6 class="fw-bold">廣告文案</h6>
+            <p>
+                「今天，你是什麼顏色？」<br>
+                星期一早晨，需要一點平靜的冷靜藍 🌊<br>
+                週五放假前，迫不及待換上活力紅 ⚡️<br>
+                漫無目的的午後，讓夢幻紫陪你做一場白日夢 💜<br>
+                或是看見陽光灑落時，開一瓶沒理由就很快樂的開心黃 ☀️
+            </p>
+            <p>
+                快樂、放空、天馬行空、熱情奔放⋯⋯<br>
+                心情，從來都沒有標準答案，<br>
+                每一天，也不一定要是同一種顏色。
+            </p>
+            <p class="fw-bold">
+                MoodDrop 心情氣泡飲<br>
+                100% 天然果汁 ✕ 清爽細緻微氣泡<br>
+                順從你的心，喝出今天的心情。<br>
+                Your Mood. Your Color.
+            </p>
+
+            <hr>
+
+            <h6 class="fw-bold">商品定位</h6>
+            <p>「隨心而飲的情緒療癒氣泡飲」— MoodDrop 不只是一瓶天然果汁氣泡水，更是現代人情緒投射與儀式感的載體。打破傳統飲料僅強調口味、機能的框架，以「色彩心理學」與「心情狀態」為核心概念，將飲品轉化為一種自我對話與日常調劑。</p>
+
+            <h6 class="fw-bold">目標客群</h6>
+            <ul class="mb-0">
+                <li><strong>核心受眾：</strong>18 – 35 歲年輕世代、都會上班族、大學生</li>
+                <li><strong>次要受眾：</strong>健康質感生活追求者、派對與戶外野餐愛好者</li>
+            </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalWork3" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Google Lyria 3.5 生成式音樂</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            <h6 class="fw-bold mt-3">曲風設定</h6>
+            主曲風：電影配樂（Cinematic Orchestral）、新古典（Neoclassical）<br>
+            子曲風：原聲吉他指彈（Acoustic Fingerstyle）、治癒系原聲帶（Emotional Soundtrack）<br>
+            情緒與氛圍：溫暖、治癒、充滿希望、遼闊且深情<br>
+            主要樂器：原聲吉他（主奏）、管弦樂弦樂群、鋼琴、豎琴／鐘琴、輕柔打擊樂（定音鼓與鈸）<br>
+            速度與節拍：中慢板（約 75–85 BPM），4/4 拍<br>
+            曲式動態：華麗序曲 → 內斂吉他主歌 → 弦樂堆疊高潮 → 吉他獨奏平靜收尾<br>
+
+            <h6 class="fw-bold mt-3">提示詞</h6>
+            溫暖治癒系電影配樂，溫柔原聲吉他指彈主奏，搭配遼闊弦樂、細膩鋼琴與豎琴。由內斂轉為磅礴感動的高潮，最後回歸吉他獨奏平靜收尾，80 BPM，充滿希望感。<br>
+
+            <h6 class="fw-bold mt-3">創作說明</h6>
+            這首作品描繪「從靜謐微光走向開闊希望，最後歸於平靜」的情感旅程。開頭以明亮的弦樂與豎琴鋪陳晨曦般的畫面，隨即轉入溫潤的原聲吉他獨奏，營造親密的內心獨白；
+            中段透過管弦樂與輕柔打擊樂層層推升，展現磅礴且充滿力量的釋懷；尾聲則卸下編制，回歸純粹的吉他尾音與泛音，留下溫暖悠長的餘韻。<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalWork4" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">Suno AI，獨一無二的音樂創作</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            <h6 class="fw-bold mt-3">完整歌詞</h6>
+            Lyrics<br>
+            [Intro - Gentle Acoustic Guitar]<br>
+
+            [Verse 1 - Male Vocal]<br>
+            I walk alone beneath the city lights<br>
+            Searching for your shadow in the night<br>
+            Every little star reminds me of you<br>
+            Every road I take leads me back to you<br>
+
+            [Verse 2 - Female Vocal]<br>
+            I hear your voice inside the summer breeze<br>
+            Like a melody drifting through the trees<br>
+            Though the miles keep pulling us apart<br>
+            You're the quiet rhythm in my heart<br>
+
+            [Pre-Chorus - Male Vocal]<br>
+            If I could cross the endless blue<br>
+
+            [Pre-Chorus - Female Vocal]<br>
+            I'd spend a thousand nights with you<br>
+
+            [Chorus - Male and Female Duet]<br>
+            Under the same sky, we shine tonight<br>
+            Two distant hearts, one guiding light<br>
+            Even if the world keeps us apart<br>
+            I can hear you calling through my heart<br>
+
+            Under the same moon, we'll find a way<br>
+            Through every night, through every day<br>
+            No matter where our dreams may fly<br>
+            I'll meet you under the same sky<br>
+
+            [Verse 3 - Male Vocal]<br>
+            The autumn leaves are falling to the ground<br>
+            Still your laughter is the sweetest sound<br>
+
+            [Verse 4 - Female Vocal]<br>
+            I'll keep your promise close to me<br>
+            Until the day we're finally free<br>
+
+            [Bridge - Alternating Male and Female Vocals]<br>
+            [Male Vocal]<br>
+            If the stars should lose their glow<br>
+
+            [Female Vocal]<br>
+            I'll be the light that leads you home<br>
+
+            [Male Vocal]<br>
+            If the night feels cold and long<br>
+
+            [Female Vocal]<br>
+            Together we will still be strong<br>
+
+            [Final Chorus - Male and Female Duet]<br>
+            Under the same sky, we shine tonight<br>
+            Two distant hearts, one guiding light<br>
+            Even if the world keeps us apart<br>
+            You're forever written in my heart<br>
+
+            Under the same moon, we'll find a way<br>
+            We'll see the dawn, we'll greet the day<br>
+            No matter where our dreams may fly<br>
+            We'll meet beneath the same blue sky<br>
+
+            [Outro - Soft Harmonized Vocals]<br>
+            Under the same sky<br>
+            You and I<br>
+
+            <h6 class="fw-bold mt-3">創作概念</h6>
+            這首歌曲的創作概念是「跨越距離的愛與思念」，描繪兩個人雖然身處不同的地方，但仍然透過心靈的連結和共同的回憶保持著深厚的情感。
+            歌詞中提到城市燈光、夏日微風、秋天落葉等意象，象徵著時間和空間的流逝，但愛與思念卻不受限制。
+            音樂編排上，使用溫暖的原聲吉他和柔和的弦樂，營造出一種溫馨而感人的氛圍，讓聽眾能夠感受到歌曲中傳達的情感深度。<br>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalWork5" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold">期中完整作品｜製作過程</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="關閉"></button>
+        </div>
+        <div class="modal-body lh-lg">
+            <h6 class="fw-bold">提案內容</h6>
+            <p class="mb-2"><strong>專案名稱：</strong>《成敗之球》（THE DECIDING BALL）</p>
+            <p class="mb-2"><strong>標語：</strong>這一球，決定我們的命運——</p>
+            <p class="mb-2"><strong>團隊成員：</strong>資二甲 第一組（林立啟、林弘逸、王亮恩、李杰翰）</p>
+            <p class="mb-2"><strong>故事與風格設定：</strong>以日本熱血運動動漫（參考《排球少年》風格）呈現的 AI 生成短片。劇情設定主角隊「蒼藍飛隼隊（Blue Falcons）」對決敵隊「烈紅重裝隊（Crimson Titans）」，從比分拉鋸的關鍵發球局切入，透過主觀視角、回憶蒙太奇與音效堆疊，描繪主角承受壓力、克服體能極限並投出致勝一球的過程。</p>
+            <p class="mb-1"><strong>使用工具：</strong></p>
+            <ul class="mb-2">
+                <li>腳本與提示詞優化：ChatGPT、Google Gemini</li>
+                <li>AI 影片生成：Google Flow</li>
+                <li>後製剪輯與音效：CapCut</li>
+            </ul>
+            <p><strong>個人負責項目：</strong>主要負責專案簡報製作與上台報告協助，記錄並統整組員在各階段的製作進度、團隊討論意見與最終決策。</p>
+
+            <hr>
+
+            <h6 class="fw-bold mb-2">開發進度</h6>
+            <div class="table-responsive">
+                <table class="table table-sm table-bordered small align-middle">
+                <thead class="table-light">
+                    <tr>
+                    <th>週次 / 日期</th>
+                    <th>目標進度</th>
+                    <th>實際進度</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>09/15（第二週）</td><td>尋找分組、題材發想</td><td>尋找分組</td></tr>
+                    <tr><td>09/22（第三週）</td><td>拍攝準備</td><td>開始討論題材</td></tr>
+                    <tr><td>09/29（第四週）</td><td>拍攝（生成影片）</td><td>暫停（未推進）</td></tr>
+                    <tr><td>10/06（第五週）</td><td>拍攝（生成影片）</td><td>討論內容與分鏡，開始生成影片</td></tr>
+                    <tr><td>10/13（第六週）</td><td>拍攝（生成影片）＋ 剪輯</td><td>生成影片 ＋ 剪輯</td></tr>
+                    <tr><td>10/20（第七週）</td><td>剪輯 ＋ 最後校稿</td><td>剪輯 ＋ 最後校稿</td></tr>
+                    <tr><td>10/27（繳件日）</td><td>成果展現</td><td>如期完成並上台簡報</td></tr>
+                </tbody>
+                </table>
+            </div>
+
+            <hr>
+
+            <h6 class="fw-bold">最終成果</h6>
+            <p class="mb-0">最終成功產出一段約 1 分 47 秒 的日系排球動漫風格 AI 短片《成敗之球》（CapCut 匯出時間軸為 00:01:46:29），結合人工配音、環境音場與節奏剪輯，完整呈現比賽緊張感與熱血逆轉氛圍。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- 自訂 JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
